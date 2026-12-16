@@ -42,6 +42,8 @@
 \usepackage{comment}
 \usepackage{blindtext}  % generate lorem ipsum
 
+
+
 %\usepackage{hyperref}  % add hypertext capabilities
 %\usepackage[mathlines]{lineno}  % Enable numbering of text and display math
 %\linenumbers\relax     % Commence numbering lines
@@ -63,17 +65,19 @@
 \title{Title}
 % Force line breaks with \\
 
-\author{Doe, J..}
-\email{j.doe@tudelft.nl}
+\author{Van Hulzen, K.J. , \& Ansing, F.}
 \affiliation{Applied Physics, Delft University of Technology, Lorentzweg 1, 2628 CJ Delft.}
 %\altaffiliation[Also at ]{Some other institute.}
 % Lines break automatically or can be forced with \\
 
-\date{\today}   % It is always \today, today,
+%\date{}   % It is always \today, today,
                 % but any date may be explicitly specified
 
 %%%%% ABSTRACT %%%%%
 \input{content/0_abstract}
+
+
+
 
 %%%%% KEYWORDS %%%%%
 \pacs{Valid PACS appear here}
@@ -88,16 +92,70 @@
 %\tableofcontents
 
 
+%%%%% PROPOSAL %%%%%
+\section{Wetenschappelijke samenvatting van het onderzoek}
+
+\section{Beschrijving van het voorgestelde onderzoek}
+\subsection{Achtergrond}
+In veel gevallen wordt de wrijvingskracht verwaarloosd, omdat deze vaak klein is ten opzichte van andere krachten en het meenemen van de weerstand moeilijk op te lossen differentiaalvergelijkingen geeft. Maar het bekijken van deze krachten geeft een interessante kijk op de connectie tussen klassieke mechanica en vloeistofmechanica. Een belangrijk onderdeel van de weerstandskracht is het Reynolds getal $Re$. Dit is een grootheid die de vergelijkingen voor wrijvingsweerstand en drukweerstand bepaald. In de vloeistofmechanica is het medium waar een object door beweegt een fysische vloeistof; lucht wordt dus beschouwd als vloeistof.
+
+\subsection{Doel en Onderzoeksvraag}
+Onderzoeksvraag: \\
+Hoe beïnvloeden stofeigenschappen van verschillende media de terminale snelheid van een vallende druppel?
+
+\section{Beschrijving van het tijdspad}
+\section{Veiligheidsaspecten}
+De grootste risico's zijn water bij elektrische apparatuur, de instelling van de voedingen en de draaiende ventilator. Alle risico's zijn met eenvoudige maatregelen beheersbaar.
+
+\begin{table}[h]
+    \caption{Veiligheidsrisico's en maatregelen.}
+    \begin{tabular}{|p{3cm}|p{5cm}|}
+        \hline
+        Risico & Maatregel \\
+        \hline
+        Water op de ventilator of voedingen & Gaasje boven de ventilator; voedingen buiten het spatbereik. \\
+        \hline
+        Te hoge spanning (max.\ 12 V) & Elke voeding vooraf op 12 V zetten en nameten. \\
+        \hline
+        Vingers in de ventilator & Niet in de buis grijpen als de ventilator draait. \\
+        \hline
+        Zeepwater in de ogen & Veiligheidsbril dragen. \\
+        \hline
+        Uitglijden over water & Gemorst water direct opnemen. \\
+        \hline
+    \end{tabular}
+\end{table}
+
+\section{Haalbaarheid}
+
+\begin{table}[H]
+    \centering
+    \begin{tabular}{l|l}
+        Week 6 Maandag  & Inschrijven topic en voorbereiding    \\
+        Week 6 Woensdag & Proefmetingen en proposal schrijven   \\
+        Week 7 Maandag  & Voorbereiding en meetdag 1            \\
+        Week 7 Woensdag & Meetdag 1 (water + ander medium)      \\
+        Week 8 Maandag  & Verwerking data dag 1 (mogelijke extra meetdag)\\
+        Week 8 Woensdag & Meetdag 2 (2 andere media)            \\
+        Week 9 Maandag  & Data verwerking en verslag schrijven  \\
+        Week 9 Woensdag & Verslag schrijven 
+    \end{tabular}
+    \caption{Weekplanning}
+    \label{tab:placeholder}
+\end{table}
+
+Het project lijkt zeer haalbaar te zijn: er kan gekeken worden naar 4 verschillende stoffen; als hiervoor te weinig tijd is tijdens de meetdagen kan er verminderd worden tot 3 stoffen of de extra meetdag kan ingepland worden. De data verwerking en het schrijven van het verslag kunnen tijdens de meetdagen ook gedaan worden en hiervoor is ook tijd voor op vrijdag.
+
 %%%%% CONTENT %%%%%
-\input{content/1_introduction}
-\input{content/2_theory}
-\input{content/3_method}
-\input{content/4_results}
-\input{content/5_discussion}
-\input{content/6_conclusion}
+%\input{content/1_introduction}
+%\input{content/2_theory}
+%\input{content/3_method}
+%\input{content/4_results}
+%\input{content/5_discussion}
+%\input{content/6_conclusion}
 
 %%%%% APPENDIX %%%%%
-\input{content/appendix}
+%\input{content/appendix}
 
 %%%%% BIBLIOGRAPHY %%%%%
 \bibliographystyle{unsrt}
